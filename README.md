@@ -4,9 +4,9 @@ A Flutter Android calculator for exact **squares (`n²`)**, **cubes (`n³`)**, *
 
 ## Download & Install on Android
 
-1. Open the [Releases](../../releases) page on your phone.
-2. Download `powers-roots-v1.0.0.apk` from the latest release.
-3. Open the downloaded file and allow installation from your browser/file manager when prompted.
+1. Open [apk/powers-roots-v1.0.0.apk](apk/powers-roots-v1.0.0.apk) on your phone.
+2. Tap **Download raw file** (or **View raw**).
+3. Open the downloaded `.apk` and allow installation from your browser or file manager when prompted.
 
 > **Note:** This release APK is signed with the default debug key for convenient sideloading. Configure a custom release keystore in `android/app/build.gradle.kts` before distributing on Google Play.
 
